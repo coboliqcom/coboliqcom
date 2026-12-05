@@ -44,7 +44,7 @@
 | **Strict Air-Gap / IP Sovereignty** | **Zero-LLM, zero cloud egress.** Runs 100% locally in a single container at **~300,000 LOC/s** across multi-million-line codebases. |
 | **Multi-year rewrite risk vs. immediate defense** | **Two paths, one engine:** harden legacy C/C++ **in-place** (100% binary drop-in) OR recompile deterministically into **`#![forbid(unsafe_code)]` Safe Rust** / **Pure Safe Go**. |
 | **Mainframe COBOL & IBM i RPG paralysis** | Exact fixed-point arithmetic (`COMP-3` / `PACKED`, zero IEEE-754 drift), bare-metal IBM COBOL 6.5 parity gates (`--strict`), and zero "JOBOL" runtime lock-in. |
-| **Supply-chain backdoor & zero-day triage** | Family 6 `CWE-506` implant forensics (**0 false positives across 9.48M LOC of Linux**) + signature-free **AST-SLS Synaptic Topology** outlier radar. |
+| **Supply-chain backdoor & zero-day triage** | Family 6 `CWE-506` implant forensics (**0 false positives across 38.18M LOC of full mainline Linux**) + 3-pass layered triage (`--critical-found`, **99.981% noise cut**) + **AST-SLS Synaptic Topology** outlier radar. |
 
 ---
 
@@ -54,7 +54,8 @@
 
 | Repository | Verified Proof & Benchmarks |
 |---|---|
-| **[`linux-kernel-9m-loc-codetruth-audit`](https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit)** | **9,480,912 LOC** (`11,635` files) of live mainline `torvalds/linux@5dff0c81` audited in **31.67s** (**299,385 LOC/s**, 0 crashes, **0** `CWE-506` backdoor FPs). Verified live bugs in Intel `i40e` (`CWE-467`, `git apply` patch) & Hirschmann `hellcreek_ptp` (`CWE-134`), plus **5/5** zero-signature outlier hits on historical `CVE-2021-22555` Netfilter `x_tables.c`. |
+| **[`linux-kernel-38m-loc-full-codetruth-benchmark`](https://github.com/coboliqcom/linux-kernel-38m-loc-full-codetruth-benchmark)** | **100% of Mainline Linux — 38,175,157 LOC** (`64,924` `.c`/`.h` files, `torvalds/linux@5dff0c81`) scanned in **3m 01s** (**210,900 LOC/s**, `0` crashes, `0` LLM tokens, **0** `CWE-506` backdoor FPs). Built-in 3-pass `--critical-found` funnel compressed `398,380` raw findings -> **`75` Layer-3 pure bugs** (**99.981% noise cut** in `0.82s`; redacted benchmark). |
+| **[`linux-kernel-9m-loc-codetruth-audit`](https://github.com/coboliqcom/linux-kernel-9m-loc-codetruth-audit)** | **9,480,912 LOC** (`11,635` files) open **Proof of Precision** (`31.67s`, **299,385 LOC/s**): verified live bugs in Intel `i40e` (`CWE-467`, `git apply` patch) & Hirschmann `hellcreek_ptp` (`CWE-134`), plus **5/5** zero-signature outlier hits on historical `CVE-2021-22555` Netfilter `x_tables.c`. |
 | **[`cve-2026-139281-ipv6-conntrack-safe-rust`](https://github.com/coboliqcom/cve-2026-139281-ipv6-conntrack-safe-rust)** | **CVE-2026-139281 (CVSS 9.1)** — 21-year-old Linux IPv6 `nf_conntrack` stateful firewall bypass: RFC 8200 byte-level PoC, CERT-C `INT31-C` hardened C, and `#![forbid(unsafe_code)]` Safe Rust immunity proof. |
 | **[`cve-2026-123158-sshole-safe-rust`](https://github.com/coboliqcom/cve-2026-123158-sshole-safe-rust)** | Deterministic `#![forbid(unsafe_code)]` Safe Rust remediation and verification proof for **CVE-2026-123158**. |
 
