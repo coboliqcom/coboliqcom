@@ -82,7 +82,7 @@
 | Repository | Target & Verification |
 |---|---|
 | **[`darpa-tractor`](https://github.com/coboliqcom/darpa-tractor)** | MIT Lincoln Laboratory DARPA TRACTOR corpus — **100% vector parity**, **0 core `unsafe`**, **0 Clippy warnings**. |
-| **[`apache13-safe-rust`](https://github.com/coboliqcom/apache13-safe-rust)** | Apache 1.3 HTTP Server reconstructed into 100% Safe Rust (`#![forbid(unsafe_code)]`). |
+| **`apache13-safe-rust`** *(Coming soon)* | Apache 1.3.42 core C-to-Safe-Rust corpus lift — **30/30 modules compiling**, final runtime parity vectors in progress. |
 | **[`tinycrypt-safe-rust`](https://github.com/coboliqcom/tinycrypt-safe-rust)** • **[`lodepng-safe-rust`](https://github.com/coboliqcom/lodepng-safe-rust)** • **[`tinyxml2-safe-rust`](https://github.com/coboliqcom/tinyxml2-safe-rust)** • **[`picojson-safe-rust`](https://github.com/coboliqcom/picojson-safe-rust)** | Deterministic Safe Rust (`no_std` / `#![forbid(unsafe_code)]`) ports synthesized from legacy C/C++. |
 | **[`smaz-pure-safe-go`](https://github.com/coboliqcom/smaz-pure-safe-go)** & **[`tinyxml2-pure-safe-go`](https://github.com/coboliqcom/tinyxml2-pure-safe-go)** | **100% Pure Safe Go** — Zero CGo, Zero `unsafe`, **`0 B/op`, `0 allocs/op`**. |
 
@@ -93,7 +93,7 @@
 | **[`nist-ccvs85-modernization-benchmark`](https://github.com/coboliqcom/nist-ccvs85-modernization-benchmark)** | **459 NIST CCVS85** COBOL benchmark programs lifted into Clean Spring Boot 3 & Safe Rust — **100% behavioral parity, 0 stubs, zero JOBOL**. |
 | **[`esrd-pricer-cobol65-verified`](https://github.com/coboliqcom/esrd-pricer-cobol65-verified)** | CMS Medicare ESRD PPS Pricer compiled bare-metal on **IBM Enterprise COBOL 6.5.0** with full forensic anatomy. |
 | **[`studio`](https://github.com/coboliqcom/studio)** | CobolIQ Spreadsheet Studio (Tauri / WASM) — high-speed in-memory multi-sheet mainframe `CodeTruth` grid. |
-| **[`sovereign-sap-mock`](https://github.com/coboliqcom/sovereign-sap-mock)** | Sovereign SAP BAPI & RAP Gateway synthesized in FastAPI + Pydantic V2. |
+| **`sovereign-sap-mock`** *(Private preview)* | Sovereign SAP BAPI & RAP Gateway synthesized in FastAPI + Pydantic V2. |
 | **[`king-cobol-nuke-the-cloud`](https://github.com/coboliqcom/king-cobol-nuke-the-cloud)** | [Play Live](https://coboliqcom.github.io/king-cobol-nuke-the-cloud/) — pure single-file HTML5 arcade built for mainframe ops (survive `03:00 AM` `S0C7` / `S0C4` / `U4038` ABENDs). |
 
 ---
