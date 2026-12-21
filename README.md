@@ -44,7 +44,7 @@
 | **Strict Air-Gap / IP Sovereignty** | **Zero-LLM, zero cloud egress.** Runs 100% locally in a single container at **~300,000 LOC/s** across multi-million-line codebases. |
 | **Multi-year rewrite risk vs. immediate defense** | **Two paths, one engine:** harden legacy C/C++ **in-place** (100% binary drop-in) OR recompile deterministically into **`#![forbid(unsafe_code)]` Safe Rust** / **Pure Safe Go**. |
 | **Mainframe COBOL & IBM i RPG paralysis** | Exact fixed-point arithmetic (`COMP-3` / `PACKED`, zero IEEE-754 drift), bare-metal IBM COBOL 6.5 parity gates (`--strict`), and zero "JOBOL" runtime lock-in. |
-| **Supply-chain backdoor & zero-day triage** | Family 6 `CWE-506` implant forensics (**0 false positives across 38.18M LOC of full mainline Linux**) + 3-pass layered triage (`--critical-found`, **99.981% noise cut**) + **AST-SLS Synaptic Topology** outlier radar. |
+| **Supply-chain backdoor & zero-day triage** | Family 6 `CWE-506` implant forensics (**0 false positives across 38.18M LOC of full mainline Linux**) + 3-pass layered triage (`--critical-found`, **99.981% noise cut**) + **CodeTruth Synaptic Topology** outlier radar. |
 
 ---
 
@@ -95,6 +95,19 @@
 | **[`studio`](https://github.com/coboliqcom/studio)** | CobolIQ Spreadsheet Studio (Tauri / WASM) — high-speed in-memory multi-sheet mainframe `CodeTruth` grid. |
 | **[`sovereign-sap-mock`](https://github.com/coboliqcom/sovereign-sap-mock)** | Sovereign SAP BAPI & RAP Gateway synthesized in FastAPI + Pydantic V2. |
 | **[`king-cobol-nuke-the-cloud`](https://github.com/coboliqcom/king-cobol-nuke-the-cloud)** | [Play Live](https://coboliqcom.github.io/king-cobol-nuke-the-cloud/) — pure single-file HTML5 arcade built for mainframe ops (survive `03:00 AM` `S0C7` / `S0C4` / `U4038` ABENDs). |
+
+---
+
+## Request Open-Source C / C++ Hardening or Safe Rust Lift
+
+Maintain or depend on a public open-source **C / C++** repository? Nominate it for deterministic hardening or a memory-safe Rust port:
+
+- **Submit via Web Form (Repository URL + Notification Email):** [coboliq.com/request](https://coboliq.com/request)
+- **Processing Cadence:** We aim to cover 100% of feasible public C / C++ requests; the open-source queue is batch-processed **twice a week** (single email notification when PR / repo links are live).
+- **What Happens Next:**
+  - **Option A — Surgical C / C++ Hardening PR Upstream:** targeted security/safety fixes submitted as reviewable PRs directly to the original upstream repository.
+  - **Option B — Clean Safe Rust Lift (`#![forbid(unsafe_code)]`):** deterministic Rust rewrite published publicly under [`github.com/coboliqcom`](https://github.com/coboliqcom) with KAT/test-vector parity.
+- **Direct / Quiet Enterprise Nominations:** [contact@coboliq.com](mailto:contact@coboliq.com) or LinkedIn DM at [linkedin.com/in/coboliq](https://www.linkedin.com/in/coboliq/).
 
 ---
 
