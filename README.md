@@ -114,7 +114,8 @@ Maintain or depend on a public open-source **C / C++** repository? Nominate it f
 ## Deploy Now or Talk Directly to Engineering
 
 - **Launch Decode.IQ on AWS Marketplace (`$1,000/mo` Air-Gapped Container):** [aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls](https://aws.amazon.com/marketplace/pp/prodview-2qyxou4u7wqls)
-- **Launch Cobol.IQ on AWS Marketplace (`$1,000/mo` Air-Gapped Container):** [aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4](https://aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4)
+- **Launch Cobol.IQ on AWS Marketplace (`$1,000/mo` Flat Air-Gapped Container):** [aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4](https://aws.amazon.com/marketplace/pp/prodview-bbumbkrkamxq4)
+- **Try Cobol.IQ Pay-As-You-Go (`$10/hr` Flexible AWS Container):** [aws.amazon.com/marketplace/pp/prodview-6mdoygzfu6py2](https://aws.amazon.com/marketplace/pp/prodview-6mdoygzfu6py2)
 - **Connect with Kris .C. on LinkedIn (Audits, PoCs, OEM / Enterprise Licensing):** [linkedin.com/in/coboliq](https://www.linkedin.com/in/coboliq/)
 - **Full Product Portfolio & Documentation:** [coboliq.com](https://coboliq.com)
 
